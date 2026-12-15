@@ -81,8 +81,19 @@ section{padding:96px 0}
 .ticks{list-style:none;display:grid;gap:12px;margin-bottom:32px}
 .ticks li{display:flex;gap:12px;align-items:center;font-size:16.5px;color:#e2e8f0}
 .ticks li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
-.phone{justify-self:center;max-width:340px;margin-top:60px;margin-bottom:-120px}
-@media(max-width:900px){.inbox .wrap{grid-template-columns:1fr}.inbox .tx{padding:70px 0 0}.phone{margin:0 auto -80px}}
+.phone{justify-self:center;position:relative;width:320px;height:640px;border-radius:48px;background:#111;padding:11px;box-shadow:0 40px 80px -20px rgba(0,0,0,.6),inset 0 0 0 2px #2b2f36;margin:60px 0}
+.ph-notch{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#000;z-index:3}
+.ph-screen{width:100%;height:100%;border-radius:38px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.ph-status{display:flex;justify-content:space-between;padding:16px 26px 6px;font-size:13px;color:#0f172a;flex:none}.ph-status span{font-size:9px;letter-spacing:1px}
+.ph-mail{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;color:#0f172a}
+.ph-mail::-webkit-scrollbar{display:none}
+.ph-top{display:flex;justify-content:space-between;padding:6px 16px;font-size:18px;color:#475569}
+.ph-subj{font-size:17px;padding:4px 16px 10px;font-weight:500}.ph-subj i{font-style:normal;font-size:11px;background:#e2e8f0;padding:2px 6px;border-radius:4px;vertical-align:middle;margin-left:4px}
+.ph-from{display:flex;gap:10px;align-items:center;padding:0 16px 10px;font-size:14px;line-height:1.3}.ph-from small{color:#64748b;font-size:11.5px}
+.ph-from .av{width:34px;height:34px;border-radius:50%;background:#0f766e;color:#fff;display:grid;place-items:center;font-weight:600}
+.ph-mail img{width:100%;display:block}
+.ph-hint{position:absolute;bottom:-34px;left:0;right:0;text-align:center;font-size:12.5px;color:#9fb0c8}
+@media(max-width:900px){.inbox .wrap{grid-template-columns:1fr}.inbox .tx{padding:70px 0 0}.phone{margin:10px auto 80px;width:290px;height:590px}}
 
 /* channels */
 .cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -138,15 +149,8 @@ footer a:hover{color:var(--ink)}
 .was p{margin-top:6px;font-size:15px;color:var(--ink2);text-decoration:line-through;text-decoration-color:#cbd5e1}
 @media(max-width:900px){.tour{grid-template-columns:1fr}.tlist{position:static;display:grid;grid-template-columns:1fr 1fr;gap:8px}.tlist button{border-color:var(--line);background:#fff;padding:11px 12px;font-size:14px}.tlist button.on{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal);background:var(--teal-l)}.tinfo{grid-template-columns:1fr}
 .subs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -24px 14px;padding:0 24px}.subs::-webkit-scrollbar{display:none}.subs button{flex:none}
-.tshot img{aspect-ratio:4/3.4;object-position:38% 0}}
-.tshot{position:relative;cursor:zoom-in}
-.tshot .zoom{position:absolute;right:10px;bottom:10px;background:rgba(15,23,42,.78);color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px;pointer-events:none}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(11,20,36,.92);display:none;overflow:auto;-webkit-overflow-scrolling:touch}
-.lb.on{display:block}
-.lb img{max-width:none;width:min(1600px,220vw);margin:60px auto 40px;border-radius:8px}
-@media(min-width:901px){.lb img{width:min(1440px,94vw)}}
-.lb button{position:fixed;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer;z-index:2}
-.lb p{position:fixed;top:22px;left:16px;color:#cbd5e1;font-size:13px}
+.tshot img{aspect-ratio:390/720;object-fit:cover;object-position:top}.tshot{max-width:420px;margin:0 auto}.tshot .bar{display:none}}
+
 
 /* saves */
 .saves{background:var(--bg)}
@@ -182,7 +186,7 @@ footer a:hover{color:var(--ink)}
 .vcol.new li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
 .vmid{display:grid;place-items:center}
 .vmid span{width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 8px 20px -8px rgba(15,23,42,.5)}
-@media(max-width:800px){.vs{grid-template-columns:1fr}.vmid{padding:10px 0}.vmid span{transform:rotate(90deg)}}
+@media(max-width:800px){.vs{grid-template-columns:1fr 1fr;gap:8px}.vmid{display:none}.vcol{padding:14px 12px;border-radius:14px}.vh{font-size:12.5px;gap:6px;margin-bottom:6px}.vh img{height:16px}.dots{display:none}.vcol li{font-size:12.5px;gap:7px;padding:9px 0;line-height:1.35;align-items:flex-start}.vcol li:before{width:15px;height:15px;background-size:11px;margin-top:1px}.vcol.new{box-shadow:0 16px 30px -18px rgba(13,148,136,.5)}}
 
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bt{min-width:0}.rule{flex-wrap:wrap;row-gap:4px}
@@ -219,6 +223,7 @@ footer a:hover{color:var(--ink)}
 @media(max-width:560px){.bento{grid-template-columns:1fr}.bt.wide,.bento .bt:last-child{grid-column:auto}}
 @media(max-width:600px){.platforms{gap:10px;padding:28px 0 52px}.pl{padding:10px;border-radius:12px}.pl svg{width:24px;height:24px}.pl .t{display:none}.pl.plus{flex-basis:100%;justify-content:center;max-width:280px;border-radius:999px;padding:9px 16px}
 .browser .bar span{padding:3px 14px;font-size:11.5px}.browser .bar a{white-space:nowrap}}
+.mnote{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:14px;color:var(--mute)}.mnote svg{width:16px;height:16px;color:var(--teal-d)}
 </style>
 </head>
 <body>
@@ -246,6 +251,7 @@ footer a:hover{color:var(--ink)}
       <a class="btn p" href="https://demo.withprimus.com" target="_blank" rel="noopener">Try the live demo</a>
       <a class="btn g" href="https://calendly.com/withprimus-info/30min" target="_blank" rel="noopener">Book a call</a>
     </div>
+    <p class="mnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Works on desktop and mobile. Check your brand from your phone.</p>
     <div class="browser">
       <div class="bar"><i></i><i></i><i></i><span>demo.withprimus.com</span><a href="https://demo.withprimus.com" target="_blank" rel="noopener">Open ↗</a></div>
       <video id="tour" poster="img/poster.jpg" controls playsinline muted autoplay loop preload="metadata"></video>
@@ -280,7 +286,7 @@ footer a:hover{color:var(--ink)}
       </div>
       <div class="tpane">
         <div class="subs" id="subs"></div>
-        <div class="tshot" id="tShot"><div class="bar"><i></i><i></i><i></i></div><img id="tImg" src="img/t/meta_creative.webp" alt=""><span class="zoom">⤢ Tap to enlarge</span></div>
+        <div class="tshot" id="tShot"><div class="bar"><i></i><i></i><i></i></div><picture><source id="tSrc" media="(max-width:900px)" srcset="img/m/meta_creative.webp"><img id="tImg" src="img/t/meta_creative.webp" alt=""></picture></div>
         <div class="tinfo">
           <div>
             <h3 id="tTitle"></h3>
@@ -303,13 +309,24 @@ footer a:hover{color:var(--ink)}
         <li>Which ads to scale and which to pause</li>
         <li>Act straight from the email</li>
       </ul>
-      <a class="btn w" href="https://demo.withprimus.com/#reports" target="_blank" rel="noopener">See a sample report</a>
     </div>
-    <img class="phone" src="img/phone.webp" alt="Primus hourly report email on a phone">
+    <div class="phone">
+      <div class="ph-notch"></div>
+      <div class="ph-screen">
+        <div class="ph-status"><b>10:02</b><span>●●● ▮</span></div>
+        <div class="ph-mail">
+          <div class="ph-top"><span>←</span><span class="ph-ic">⋮</span></div>
+          <div class="ph-subj">Lumora hourly — 15 Dec <i>Inbox</i></div>
+          <div class="ph-from"><b class="av">L</b><div><b>Lumora</b> <small>10:02 PM</small><br><small>to me ▾</small></div></div>
+          <img src="img/email_full.webp" alt="Hourly report email">
+        </div>
+      </div>
+      <div class="ph-hint">Scroll the email ↕</div>
+    </div>
   </div>
 </section>
 
-<section class="saves" style="padding-top:170px">
+<section class="saves">
   <div class="wrap">
     <div class="sh">
       <h2>Your daily checklist, done for you.</h2>
@@ -396,6 +413,7 @@ footer a:hover{color:var(--ink)}
       <details><summary>Can I try it first?</summary><p>Yes. The live demo has every tab, with a sample brand and made-up numbers. No sign-up.</p></details>
       <details><summary>Which platforms does it work with?</summary><p>Meta, Google Ads, Amazon, TikTok Shop and Shopify today, plus your inventory, email &amp; SMS and support data. Use something else, like Walmart, Google Analytics, Snapchat or Pinterest? Tell us your setup and we'll connect it. Every dashboard is set up around the channels you actually use.</p></details>
       <details><summary>Can it be set up for our way of working?</summary><p>Yes. Tell us what you track today and we'll set up the rules, reports and tabs around it, including custom views built for you.</p></details>
+      <details><summary>Does it work on my phone?</summary><p>Yes. The dashboard is built for mobile too, so you can check numbers and act on ads from your phone, not just your laptop.</p></details>
       <details><summary>How much does it cost?</summary><p>It depends on what you connect. Book a call and we'll walk you through it.</p></details>
     </div>
   </div>
@@ -414,7 +432,6 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 </main>
-<div class="lb" id="lb"><p>Scroll to see the whole screen</p><button aria-label="Close">×</button><img id="lbImg" alt=""></div>
 
 <footer>
   <div class="wrap">
@@ -454,14 +471,14 @@ const T={
 };
 const $=s=>document.querySelector(s);
 let cur='meta';
-function show(k,i){const it=T[k][i];$('#tImg').src='img/t/'+it[1]+'.webp';$('#tImg').alt=it[2];$('#tTitle').textContent=it[2];$('#tList').innerHTML=it[3].map(x=>'<li>'+x+'</li>').join('');$('#tWas').textContent=it[4];
+function show(k,i){const it=T[k][i];$('#tImg').src='img/t/'+it[1]+'.webp';$('#tSrc').srcset='img/m/'+it[1]+'.webp';$('#tImg').alt=it[2];$('#tTitle').textContent=it[2];$('#tList').innerHTML=it[3].map(x=>'<li>'+x+'</li>').join('');$('#tWas').textContent=it[4];
  $('#subs').innerHTML=T[k].length>1?T[k].map((x,j)=>'<button class="'+(j===i?'on':'')+'" data-i="'+j+'">'+x[0]+'</button>').join(''):'';}
 document.querySelectorAll('.tlist button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tlist button').forEach(x=>x.classList.toggle('on',x===b));cur=b.dataset.t;show(cur,0)});
 $('#subs').onclick=e=>{const b=e.target.closest('button');if(b)show(cur,+b.dataset.i)};
 show('meta',0);
-$('#tShot').onclick=()=>{$('#lbImg').src=$('#tImg').src;$('#lb').classList.add('on');document.body.style.overflow='hidden'};
-$('#lb').onclick=e=>{if(e.target.tagName!=='IMG'){$('#lb').classList.remove('on');document.body.style.overflow=''}};
-Object.values(T).flat().forEach(x=>{const im=new Image();im.src='img/t/'+x[1]+'.webp'});
+function eqRows(){const a=[...document.querySelectorAll('.vcol.old li')],b=[...document.querySelectorAll('.vcol.new li')];a.concat(b).forEach(x=>x.style.minHeight='');a.forEach((x,i)=>{const h=Math.max(x.offsetHeight,b[i].offsetHeight);x.style.minHeight=b[i].style.minHeight=h+'px'})}
+eqRows();addEventListener('resize',eqRows);document.fonts&&document.fonts.ready.then(eqRows);
+const mob=matchMedia('(max-width:900px)').matches;Object.values(T).flat().forEach(x=>{const im=new Image();im.src=(mob?'img/m/':'img/t/')+x[1]+'.webp'});
 </script>
 </body>
 </html>
