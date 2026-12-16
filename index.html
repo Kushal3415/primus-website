@@ -224,6 +224,34 @@ footer a:hover{color:var(--ink)}
 @media(max-width:600px){.platforms{gap:10px;padding:28px 0 52px}.pl{padding:10px;border-radius:12px}.pl svg{width:24px;height:24px}.pl .t{display:none}.pl.plus{flex-basis:100%;justify-content:center;max-width:280px;border-radius:999px;padding:9px 16px}
 .browser .bar span{padding:3px 14px;font-size:11.5px}.browser .bar a{white-space:nowrap}}
 .mnote{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:14px;color:var(--mute)}.mnote svg{width:16px;height:16px;color:var(--teal-d)}
+
+/* section separation */
+section{border-top:1px solid var(--line)}
+.hero,.inbox,.cta{border-top:0}
+.eb{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d);background:var(--teal-l);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+.inbox .eb{background:rgba(20,184,166,.15);color:#5eead4}
+#features{background:#fff}
+.custom{background:#fff}
+/* on phone section */
+.onphone{background:linear-gradient(180deg,#effaf8,#fff)}
+.onphone .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.op-tx h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:14px}
+.op-tx>p{font-size:18px;color:var(--mute);margin-bottom:24px;max-width:480px}
+.ticks2.big li{font-size:16.5px;color:var(--ink)}
+.op-cta{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
+.qr{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute);line-height:1.35}
+.qr img{width:84px;height:84px;background:#fff;padding:6px;border:1px solid var(--line);border-radius:10px}
+.op-phone{margin:0;justify-self:center}
+.ph-screen.live{position:relative;padding-top:46px;background:#f4f6f9}
+.ph-screen.live iframe{border:0;width:390px;height:calc((640px - 22px - 46px)/0.765);transform:scale(.765);transform-origin:0 0;display:block}
+.ph-screen.live img{display:none;width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:900px){.onphone .wrap{grid-template-columns:1fr;gap:36px}.qr{display:none}.op-cta{justify-content:flex-start}
+ .ph-screen.live iframe{display:none}.ph-screen.live img{display:block}.ph-screen.live{overflow-y:auto}}
+@media(max-width:900px){.op-phone{width:290px;height:590px}}
+/* bento mobile: text first, compact visuals */
+@media(max-width:560px){.bt{padding:18px}.bt h4{order:-2;margin:0 0 4px;font-size:18px}.bt p{order:-1;margin-bottom:14px;font-size:15px;color:var(--ink2)}.vis{min-height:0;padding:12px}.bt.dark{flex-direction:column}.bt.dark .dtx{order:-1}.bento{gap:12px}.rule{font-size:13px}}
+/* section heading spacing on mobile */
+@media(max-width:600px){section{padding:72px 0}.sh{margin-bottom:32px}.sh h2{font-size:30px}}
 </style>
 </head>
 <body>
@@ -233,6 +261,7 @@ footer a:hover{color:var(--ink)}
     <a class="logo" href="#top"><img class="lm" src="img/mark.png" alt=""><img class="lw" src="img/word.png" alt="Primus"></a>
     <nav>
       <a href="#features">Features</a>
+      <a href="#mobile">On your phone</a>
       <a href="#inbox">Hourly report</a>
       <a href="#custom">Customize</a>
       <a href="#faq">FAQ</a>
@@ -270,6 +299,7 @@ footer a:hover{color:var(--ink)}
 <section id="features">
   <div class="wrap">
     <div class="sh">
+      <span class="eb">Product tour</span>
       <h2>Every tab, explained.</h2>
       <p>Pick a channel to see what you can check and do from it.</p>
     </div>
@@ -299,9 +329,37 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
+<section class="onphone" id="mobile">
+  <div class="wrap">
+    <div class="op-tx">
+      <span class="eb">On your phone</span>
+      <h2>Run your brand from your phone.</h2>
+      <p>The full dashboard works on mobile. Check every channel and fix what needs fixing, wherever you are.</p>
+      <ul class="ticks2 big">
+        <li>Every tab, sized for your phone</li>
+        <li>Scale a winner or pause a loser in one tap</li>
+        <li>Approve automations on the go</li>
+        <li>Hourly report in your inbox, with buttons that act</li>
+      </ul>
+      <div class="op-cta">
+        <a class="btn p" href="https://demo.withprimus.com" target="_blank" rel="noopener">Open the demo</a>
+        <div class="qr"><img src="img/qr.svg" alt="QR code for demo.withprimus.com"><span>Scan to try it<br>on your phone</span></div>
+      </div>
+    </div>
+    <div class="phone op-phone">
+      <div class="ph-notch"></div>
+      <div class="ph-screen live">
+        <iframe src="https://demo.withprimus.com/#meta" title="Primus live demo on a phone" loading="lazy"></iframe>
+        <img src="img/m/meta_action.webp" alt="Primus Actions tab on a phone">
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="inbox" id="inbox">
   <div class="wrap">
     <div class="tx">
+      <span class="eb">Hourly report</span>
       <h2>An update every hour, in your inbox.</h2>
       <p>Know how today is going without opening a single dashboard.</p>
       <ul class="ticks">
@@ -329,6 +387,7 @@ footer a:hover{color:var(--ink)}
 <section class="saves">
   <div class="wrap">
     <div class="sh">
+      <span class="eb">Before and after</span>
       <h2>Your daily checklist, done for you.</h2>
       <p>The jobs that used to eat your morning.</p>
     </div>
@@ -363,6 +422,7 @@ footer a:hover{color:var(--ink)}
 <section class="custom" id="custom">
   <div class="wrap">
     <div class="sh">
+      <span class="eb">Made for you</span>
       <h2>Set up around your brand.</h2>
       <p>No two brands run the same way, so Primus doesn't either.</p>
     </div>
@@ -407,7 +467,8 @@ footer a:hover{color:var(--ink)}
 
 <section id="faq" style="background:var(--bg)">
   <div class="wrap">
-    <div class="sh"><h2>FAQ</h2></div>
+    <div class="sh"><span class="eb">Questions</span>
+      <h2>FAQ</h2></div>
     <div class="faq">
       <details><summary>Will it change my ads on its own?</summary><p>No. Every change and every automation waits for your confirmation.</p></details>
       <details><summary>Can I try it first?</summary><p>Yes. The live demo has every tab, with a sample brand and made-up numbers. No sign-up.</p></details>
