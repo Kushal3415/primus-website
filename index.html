@@ -28,7 +28,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.1}
 .btn.w{background:#fff;color:var(--ink)}
 .btn.o{border-color:rgba(255,255,255,.25);color:#fff}.btn.o:hover{border-color:#fff}
 
-/* logo — same mark and wordmark as the dashboard */
+/* logo, same mark and wordmark as the dashboard */
 .logo{display:flex;align-items:center;gap:10px}
 .logo .lm{height:30px;width:auto}.logo .lw{height:13px;width:auto}
 .logo span{font:700 15px/1 Inter,Arial,sans-serif;letter-spacing:4px;color:var(--ink)}
@@ -245,7 +245,8 @@ section{border-top:1px solid var(--line)}
 .op-phone{margin:0;justify-self:center}
 .ph-screen.live{position:relative;padding-top:46px;background:#f4f6f9}
 .ph-screen.live iframe{border:0;width:390px;height:calc((640px - 22px - 46px)/0.765);transform:scale(.765);transform-origin:0 0;display:block}
-.ph-screen.live img{display:none;width:100%;height:100%;object-fit:cover;object-position:top}
+.ph-screen.live img{display:none;width:100%;height:auto}
+.ph-screen.live{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.ph-screen.live::-webkit-scrollbar{display:none}
 @media(max-width:900px){.onphone .wrap{grid-template-columns:1fr;gap:36px}.qr{display:none}.op-cta{justify-content:flex-start}
  .ph-screen.live iframe{display:none}.ph-screen.live img{display:block}.ph-screen.live{overflow-y:auto}}
 @media(max-width:900px){.op-phone{width:290px;height:590px}}
@@ -306,6 +307,9 @@ section{border-top:1px solid var(--line)}
 .scope .ctas{margin-top:32px}
 @media(max-width:900px){.steps{grid-template-columns:1fr}}
 .hero p.mnote{font-size:14px;max-width:none}
+.hero{background:radial-gradient(900px 420px at 50% -8%,rgba(20,184,166,.18),transparent 65%),linear-gradient(#fff,#f6f8fa)}
+.hero h1{letter-spacing:-.035em}
+.hero p.mnote{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
 </style>
 </head>
 <body>
@@ -329,7 +333,7 @@ section{border-top:1px solid var(--line)}
 <section class="hero">
   <div class="wrap">
     <h1>85% less time on reports. <em>40% less wasted on Meta.</em></h1>
-    <p>Primus puts every channel on one screen, sorts your ads into Scale, Pause and Watch, and emails you every hour — so a losing creative gets paused the same day, not at next week's review.</p>
+    <p>Every channel on one screen. An hourly email that catches losing ads the same day.</p>
     <div class="ctas">
       <a class="btn p" href="https://demo.withprimus.com" target="_blank" rel="noopener">Try the live demo</a>
       <a class="btn g" href="https://calendly.com/withprimus-info/30min" target="_blank" rel="noopener">Book a call</a>
@@ -353,11 +357,11 @@ section{border-top:1px solid var(--line)}
 <section class="results" id="results">
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><b>85%</b><h3>less time making reports</h3><p>Hourly, daily and weekly reports build and send themselves. Nobody exports, sorts or pastes numbers into a sheet again.</p></div>
-      <div class="stat"><b>40%</b><h3>less wasted spend on Meta</h3><p>Losing creatives are flagged in the hourly email and paused from it, the same day — not found at next week's review.</p></div>
-      <div class="stat"><b>1 hr</b><h3>to catch a losing ad</h3><p>Every ad is checked against your rules every hour, so nobody has to sit and watch the dashboard.</p></div>
+      <div class="stat"><b>85%</b><h3>less time making reports</h3><p>Hourly, daily and weekly reports send themselves.</p></div>
+      <div class="stat"><b>40%</b><h3>less wasted spend on Meta</h3><p>Losing ads get paused from the hourly email, the same day.</p></div>
+      <div class="stat"><b>1 hr</b><h3>to catch a losing ad</h3><p>Every ad is checked against your rules, every hour.</p></div>
     </div>
-    <p class="fine">Results from brands running Primus. Yours depend on your spend and how your team works today.</p>
+    <p class="fine">Results from brands running Primus.</p>
   </div>
 </section>
 
@@ -365,17 +369,17 @@ section{border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="sh">
       <span class="eb">Where the 40% comes from</span>
-      <h2>Bad ads don't wait for your weekly review.</h2>
-      <p>A creative that stops working keeps spending until someone notices. Primus makes sure someone notices within the hour.</p>
+      <h2>Don't wait for tomorrow's review.</h2>
+      <p>A losing ad keeps spending until someone looks. Primus looks every hour.</p>
     </div>
     <div class="tl">
       <div class="tlr">
-        <div class="tlh"><b>The usual way</b><span>Ad goes bad on Monday · <span class="loss">5 days of spend lost</span></span></div>
-        <div class="days"><div class="day bad"><small>Mon</small>Stops selling</div><div class="day bad"><small>Tue</small>Spending</div><div class="day bad"><small>Wed</small>Spending</div><div class="day bad"><small>Thu</small>Spending</div><div class="day bad"><small>Fri</small>Found at the weekly review</div></div>
+        <div class="tlh"><b>The usual way</b><span>Ad goes bad at 9 AM · <span class="loss">a full day of spend lost</span></span></div>
+        <div class="days"><div class="day bad"><small>9 AM</small>Stops selling</div><div class="day bad"><small>12 PM</small>Spending</div><div class="day bad"><small>4 PM</small>Spending</div><div class="day bad"><small>9 PM</small>Spending</div><div class="day bad"><small>Next day</small>Found in the daily review</div></div>
       </div>
       <div class="tlr new">
-        <div class="tlh"><b>With Primus</b><span>Ad goes bad on Monday · <span class="save">stopped by 11 AM</span></span></div>
-        <div class="days"><div class="day ok"><small>Mon 10:00</small>Hourly email flags it</div><div class="day ok"><small>Mon 10:04</small>Paused from the email</div><div class="day off"><small>Tue</small>Budget goes to winners</div><div class="day off"><small>Wed</small>—</div><div class="day off"><small>Thu</small>—</div></div>
+        <div class="tlh"><b>With Primus</b><span>Ad goes bad at 9 AM · <span class="save">stopped by 10 AM</span></span></div>
+        <div class="days"><div class="day ok"><small>10:00</small>Hourly email flags it</div><div class="day ok"><small>10:04</small>Paused from the email</div><div class="day off"><small>12 PM</small>Budget goes to winners</div><div class="day off"><small>4 PM</small></div><div class="day off"><small>9 PM</small></div></div>
       </div>
     </div>
   </div>
@@ -421,12 +425,11 @@ section{border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="ob">
       <div>
-        <q>I don't need another dashboard. I need answers.</q>
+        <q>I need answers, not another dashboard.</q>
         <h2>Just ask Primus.</h2>
-        <p>Type a question in plain English. Primus answers from your ads, store, inventory, shipping and support data — with the numbers, and a link to the tab that backs them up.</p>
+        <p>Ask in plain English. Get the numbers, and the tab behind them.</p>
         <div class="qs"><span>Which ads should I pause?</span><span>Why did ROAS drop yesterday?</span><span>What runs out of stock first?</span><span>Which orders are stuck?</span></div>
-        <ul class="ticks2 big"><li>Every answer shows where its numbers came from</li><li>Follow-up questions, one tap away</li><li>It reads your data. It never changes anything without your OK</li></ul>
-        <p style="margin-top:22px"><a class="btn p" href="https://demo.withprimus.com/#ask" target="_blank" rel="noopener">Try Ask Primus in the demo</a></p>
+        <p><a class="btn p" href="https://demo.withprimus.com/#ask" target="_blank" rel="noopener">Try Ask Primus in the demo</a></p>
       </div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><picture><source media="(max-width:900px)" srcset="img/m/ask.webp"><img src="img/t/ask.webp" alt="Ask Primus answering which channel makes money" loading="lazy"></picture></div>
     </div>
@@ -437,11 +440,10 @@ section{border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="ob">
       <div>
-        <q>Our ROAS looks fine. So where is the money?</q>
+        <q>Our ROAS looks fine. Where is the money?</q>
         <h2>See profit, not just ROAS.</h2>
-        <p>Primus takes out product cost, shipping, platform fees and ad spend for every channel, so you see what you actually keep — and which channel is quietly losing money.</p>
-        <ul class="ticks2 big"><li>Contribution margin by channel, every day</li><li>Break-even ROAS for each channel, next to the real one</li><li>Profit for every ad, next to its ROAS</li><li>MER and POAS, worked out for you</li></ul>
-        <p style="margin-top:22px"><a class="lnk" href="https://demo.withprimus.com/#pnl" target="_blank" rel="noopener">See the Profit view in the demo →</a></p>
+        <p>Product cost, shipping, fees and ads taken out, channel by channel.</p>
+        <ul class="ticks2 big"><li>Contribution margin by channel</li><li>Break-even ROAS next to the real one</li><li>Profit for every ad</li></ul>
       </div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><picture><source media="(max-width:900px)" srcset="img/m/pnl_profit.webp"><img src="img/t/pnl_profit.webp" alt="Profit view with contribution margin by channel" loading="lazy"></picture></div>
     </div>
@@ -469,8 +471,9 @@ section{border-top:1px solid var(--line)}
       <div class="ph-notch"></div>
       <div class="ph-screen live">
         <iframe src="https://demo.withprimus.com/#meta" title="Primus live demo on a phone" loading="lazy"></iframe>
-        <img src="img/m/meta_action.webp" alt="Primus Actions tab on a phone">
+        <img src="img/m/phone_full.webp" alt="Primus dashboard on a phone">
       </div>
+      <div class="ph-hint" style="color:var(--mute)">Scroll the dashboard ↕</div>
     </div>
   </div>
 </section>
@@ -480,12 +483,12 @@ section{border-top:1px solid var(--line)}
     <div class="tx">
       <span class="eb">85% less time on reports</span>
       <h2>An update every hour, in your inbox.</h2>
-      <p>Know how today is going without opening a single dashboard — or building a single report.</p>
+      <p>Know how today is going without opening a dashboard or building a report.</p>
       <ul class="ticks">
         <li>Today vs. yesterday, every channel</li>
         <li>Which ads to scale and which to pause</li>
         <li>Act straight from the email</li>
-        <li>Winners wearing out and orders stuck in transit, flagged</li>
+        <li>Tired creatives and stuck orders, flagged</li>
       </ul>
     </div>
     <div class="phone">
@@ -494,7 +497,7 @@ section{border-top:1px solid var(--line)}
         <div class="ph-status"><b>10:02</b><span>●●● ▮</span></div>
         <div class="ph-mail">
           <div class="ph-top"><span>←</span><span class="ph-ic">⋮</span></div>
-          <div class="ph-subj">Lumora hourly — 15 Dec <i>Inbox</i></div>
+          <div class="ph-subj">Lumora hourly, 15 Dec <i>Inbox</i></div>
           <div class="ph-from"><b class="av">L</b><div><b>Lumora</b> <small>10:02 PM</small><br><small>to me ▾</small></div></div>
           <img src="img/email_full.webp" alt="Hourly report email">
         </div>
@@ -519,7 +522,7 @@ section{border-top:1px solid var(--line)}
           <li>Export reports, sort ads in a spreadsheet</li>
           <li>Change budgets one ad at a time</li>
           <li>Set an alarm to raise budgets at 6 AM</li>
-          <li>Find losing ads at the weekly review</li>
+          <li>Find losing ads at the daily review</li>
           <li>Guess when stock will run out</li>
           <li>Chase late orders when customers complain</li>
           <li>Ask the team who changed what</li>
@@ -548,16 +551,14 @@ section{border-top:1px solid var(--line)}
     <div class="sh">
       <span class="eb">Custom scope</span>
       <h2>If you track it, we can build it.</h2>
-      <p>Tell us what your team checks today — in sheets, in seller panels, by hand — and we build it into your Primus: tabs, metrics, rules, reports and integrations.</p>
+      <p>Show us how your team works. We build it into Primus.</p>
     </div>
     <div class="steps">
-      <div class="step"><i>1</i><h4>Show us how you work</h4><p>On a call, walk us through the sheets, reports and daily checks your team relies on.</p></div>
-      <div class="step"><i>2</i><h4>We scope and build it</h4><p>We agree what goes in, then build it: new tabs, custom metrics, your rules, new data sources.</p></div>
-      <div class="step"><i>3</i><h4>It lives in your dashboard</h4><p>It shows up next to everything else, and in your hourly and daily emails if you want it there.</p></div>
+      <div class="step"><i>1</i><h4>Show us</h4><p>Walk us through your sheets and daily checks.</p></div>
+      <div class="step"><i>2</i><h4>We build it</h4><p>New tabs, metrics, rules and data sources.</p></div>
+      <div class="step"><i>3</i><h4>It goes live</h4><p>Right in your dashboard and your emails.</p></div>
     </div>
-    <div class="ex">
-      <span>Flipkart, Myntra, Nykaa</span><span>Blinkit, Zepto, Instamart</span><span>Shiprocket, Delhivery</span><span>COD &amp; RTO tracking</span><span>P&amp;L with your real COGS</span><span>Offline &amp; retail sales</span><span>Influencer payouts</span><span>Your Google Sheets</span><span class="plus">+ whatever you need</span>
-    </div>
+    <div class="ex"><span>Any sales channel</span><span>Any shipping partner</span><span>Your own metrics</span><span>Your Google Sheets</span><span class="plus">+ whatever you need</span></div>
     <div class="ctas"><a class="btn p" href="https://calendly.com/withprimus-info/30min" target="_blank" rel="noopener">Scope it with us</a></div>
   </div>
 </section>
@@ -617,9 +618,9 @@ section{border-top:1px solid var(--line)}
       <details><summary>Can I try it first?</summary><p>Yes. The live demo has every tab, with a sample brand and made-up numbers. No sign-up.</p></details>
       <details><summary>Which platforms does it work with?</summary><p>Meta, Google Ads, Amazon, TikTok Shop and Shopify today, plus your inventory, email &amp; SMS and support data. Use something else, like Walmart, Google Analytics, Snapchat or Pinterest? Tell us your setup and we'll connect it. Every dashboard is set up around the channels you actually use.</p></details>
       <details><summary>Can it be set up for our way of working?</summary><p>Yes. Tell us what you track today and we'll set up the rules, reports and tabs around it, including custom views built for you.</p></details>
-      <details><summary>We need something that isn't in the demo. Can you build it?</summary><p>Yes — that's what custom scope is for. Show us the sheet, report or check your team does by hand, and we'll scope it with you and build it into your dashboard: a new tab, a metric, a rule, or a new data source like a marketplace, quick-commerce app or shipping partner.</p></details>
+      <details><summary>We need something that isn't in the demo. Can you build it?</summary><p>Yes, that's what custom scope is for. Show us the sheet, report or check your team does by hand, and we'll build it into your dashboard as a tab, a metric, a rule or a new data source.</p></details>
       <details><summary>How does Ask Primus get its answers?</summary><p>From the same connected data as your dashboard. Every answer shows where its numbers came from and links to the tab behind it. It only reads; it never changes a budget or an ad without your confirmation.</p></details>
-      <details><summary>Do you work with Indian D2C brands?</summary><p>Yes. Tell us where you sell and ship — your site, marketplaces, quick commerce, your courier partners — and we'll set Primus up around those channels.</p></details>
+      <details><summary>Do you work with Indian D2C brands?</summary><p>Yes. Tell us where you sell and ship, and we'll set Primus up around those channels.</p></details>
       <details><summary>Does it work on my phone?</summary><p>Yes. The dashboard is built for mobile too, so you can check numbers and act on ads from your phone, not just your laptop.</p></details>
       <details><summary>How much does it cost?</summary><p>It depends on what you connect. Book a call and we'll walk you through it.</p></details>
     </div>
@@ -630,7 +631,7 @@ section{border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="box">
       <h2>Less time on reports. Less wasted on Meta.</h2>
-      <p>30 minutes, on your own numbers. No commitment.</p>
+      <p>30 minutes on your own numbers. No commitment.</p>
       <div class="ctas">
         <a class="btn p" href="https://calendly.com/withprimus-info/30min" target="_blank" rel="noopener">Book a call</a>
         <a class="btn o" href="https://demo.withprimus.com" target="_blank" rel="noopener">Try the live demo</a>
@@ -669,7 +670,7 @@ const T={
   ['Team','meta_poc','See how each media buyer is doing',['Spend, revenue and ROAS per buyer','Launches, hit rate and winners over time','Launches per day, by person'],'Building a weekly team report by hand'],
   ['Overview','meta_overview','All your Meta accounts, at a glance',['Spend, revenue, ROAS, checkouts and cost per checkout','Every number compared with the previous period','30-day trend and a breakdown by account'],'Switching between ad accounts to add up the numbers']
  ],
- google:[['Campaigns','google','From campaign to search term in two clicks',['Cost, conversions and ROAS by campaign','Google\'s numbers next to real Shopify orders from UTM','Open any campaign for its keywords, search terms and products','Daily trend of cost vs. conversion value'],'Digging through Google Ads reports to find what\'s spending']],
+ google:[['Overview','google','Google Ads at a glance',['Cost, conversions and ROAS','Google\'s numbers next to real Shopify orders','Every campaign with its budget and spend','Click a campaign for its keywords and search terms'],'Digging through Google Ads reports to find what\'s spending']],
  amazon:[['Performance','amazon','Your Amazon business, with insights',['Daily sales, orders, ad spend and ROAS','Sales, BSR, buy box and FBA stock for every ASIN','How your Meta spend moves Amazon revenue'],'Seller Central, Brand Analytics and a spreadsheet'],
          ['Amazon Ads','amazon_ads','Manage Amazon Ads without the console',['Every campaign with spend, sales, ACOS and ROAS','Suggestions to raise, lower or pause, with the reason','Change history for budgets and bids'],'Opening the Amazon Ads console campaign by campaign']],
  tiktok:[['Overview','tiktok','TikTok Shop, day by day',['Shop revenue, orders, ad spend and ROAS','GMV Max campaign results that add up to the totals','A 30-day trend and daily table'],'Opening Seller Center every day to check how GMV Max is doing']],
