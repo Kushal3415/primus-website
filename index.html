@@ -310,6 +310,11 @@ section{border-top:1px solid var(--line)}
 .hero{background:radial-gradient(900px 420px at 50% -8%,rgba(20,184,166,.18),transparent 65%),linear-gradient(#fff,#f6f8fa)}
 .hero h1{letter-spacing:-.035em}
 .hero p.mnote{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.hero p.mnote{margin-top:18px;font-size:13px;padding:5px 12px}
+.tshot,.shot{position:relative}
+@media(max-width:900px){.tshot:after,.shot:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}}
+@media(max-width:600px){.hero{padding-top:40px}.hero h1{font-size:30px;line-height:1.12;margin-bottom:0}.hero p.sub{display:none}.ctas{margin-top:22px}.ctas .btn{padding:11px 16px;font-size:14.5px}.browser{margin-top:28px}}
+h1,h2{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -333,12 +338,12 @@ section{border-top:1px solid var(--line)}
 <section class="hero">
   <div class="wrap">
     <h1>85% less time on reports. <em>40% less wasted on Meta.</em></h1>
-    <p>Every channel on one screen. An hourly email that catches losing ads the same day.</p>
+    <p class="sub">Every channel on one screen. An hourly email that catches losing ads the same day.</p>
     <div class="ctas">
       <a class="btn p" href="https://demo.withprimus.com" target="_blank" rel="noopener">Try the live demo</a>
       <a class="btn g" href="https://calendly.com/withprimus-info/30min" target="_blank" rel="noopener">Book a call</a>
     </div>
-    <p class="mnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Works on desktop and mobile. Check your brand from your phone.</p>
+    <p class="mnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Works on mobile too</p>
     <div class="browser">
       <div class="bar"><i></i><i></i><i></i><span>demo.withprimus.com</span><a href="https://demo.withprimus.com" target="_blank" rel="noopener">Open ↗</a></div>
       <video id="tour" poster="img/poster.jpg" controls playsinline muted autoplay loop preload="metadata"></video>
